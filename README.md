@@ -1,2 +1,38 @@
-# bearduo
-https://github.com/Bearking701/good-pet-naiwa-feidudu
+# 共宠 · 肥嘟嘟与奶娃（Bear 定制版）
+
+两只 Windows 桌宠合成一个安装包。会走路、会发呆、会睡觉，还会为了抢镜掐一架。
+
+**下载页：https://github.com/Bearking701/bearduo/releases/latest**
+
+## 下载
+
+| 文件 | 说明 | 大小 |
+| --- | --- | --- |
+| Bearduo-3.1-Setup.zip | 一键升级安装包，覆盖旧版并保留个人设置 | 109 MB |
+| bearduo-3.1-source.zip | 完整 C# 工程，build.ps1 可直接构建 | 0.19 MB |
+| Bearduo-3.1-Environment.txt | 运行环境与依赖说明 | 1 KB |
+
+## 这一版做了什么
+
+- **包体瘦身**：旧版 417 MB 到约 109 MB。素材 0.75 重采样、256 色、去重、单安装包，按最大显示尺寸算没有可见损失。
+- **结构重整**：一个引擎加两套素材，`宠物.exe --pet fei|wawa` 决定身份；程序目录与个人设置分离，覆盖安装不丢设置。
+- **打架动画**：两只撞脸 9 秒完整编排，逼近、蓄力、冲撞星爆、二次顶牛、判定、退场；台词 5 组、每组 9 句。
+- **菜单整合**：托盘与右键菜单合并，每一项都标明主动触发方式。
+- **Bear 水印开关**：默认开启，可随时关闭。
+
+## 怎么玩
+
+- 单击肚子或双击：抱一下、大笑
+- 单击头顶：抬头三连
+- 悬停：张开手
+- 拖到屏幕边缘：贴着边缘偷看
+- 把文件拖到它身上：喂食
+- Shift 加右键：完整菜单，含「找伙伴 → 切磋一下」
+
+## 安装
+
+1. 下载 Bearduo-3.1-Setup.zip 并解压，双击安装包。
+2. 程序装到 `%LOCALAPPDATA%\Programs\BearDuo`，个人设置在 `%LOCALAPPDATA%\BearDuo`，覆盖安装不会丢。
+3. 静默安装：`Bearduo-3.1-Setup.exe /S`；保留旧数据用 `--keep-data`；卸载用 `--uninstall`。
+
+仅支持 Windows。角色与音频素材的再分发授权以原作者 LIN4RUN 的 MIT 许可为前提，衍生素材请自行核实。
